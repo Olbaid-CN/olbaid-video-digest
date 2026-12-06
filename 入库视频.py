@@ -281,8 +281,8 @@ def main():
         lframes = sorted(os.listdir(os.path.join(repo, latest['slug'], 'frames')))
         pick = [lframes[0], lframes[len(lframes)//2], lframes[-1]] if len(lframes) >= 3 else lframes
         rr = run(['git', 'remote', 'get-url', 'origin'], cwd=repo).stdout.strip()
-        mm = re.search(r'github\.com[:/]([^/]+/[^/.]+?)(?:\.git)?$', rr)
-        ghpath = mm.group(1) if mm else 'MaYuHang1997/olbaid-video-digest'
+        mm = re.search(r'github[^:/]*[:/]([^/]+/[^/.]+?)(?:\.git)?$', rr)
+        ghpath = mm.group(1) if mm else 'Olbaid-CN/olbaid-video-digest'
         for fn in pick:
             # raw.githubusercontent 在国内常被墙；jsDelivr CDN 镜像实测可达
             lines.append(f"![{latest['slug']}](https://cdn.jsdelivr.net/gh/{ghpath}@main/{latest['slug']}/frames/{fn})")
