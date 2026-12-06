@@ -1,0 +1,21 @@
+{
+  "slug": "BV1emyfznE4E",
+  "bvid": "BV1emyfznE4E",
+  "source_url": "https://www.bilibili.com/video/BV1emyfznE4E",
+  "source_sha256": "C563FBFD38EA356237D870CAC7B79FBFF8B376459232D44EC02EEE12DF41E086",
+  "duration_sec": 10.03,
+  "width": 964,
+  "height": 720,
+  "fps_extract": 2.0,
+  "frames": 20,
+  "bili_title": "不办也得办",
+  "bili_uploader": "黑白の协奏曲",
+  "bili_uploader_id": 29361686,
+  "comments_total": 152,
+  "comments_fetched": 3,
+  "danmaku_fetched": 7,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-07T04:15:08+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}
