@@ -1,0 +1,21 @@
+{
+  "slug": "BV1uJsG6LEuh",
+  "bvid": "BV1uJsG6LEuh",
+  "source_url": "https://www.bilibili.com/video/BV1uJsG6LEuh",
+  "source_sha256": "EF684BCB661BA493BABF80EB4857A758FB1B1D72D999121ECC8086C7DCB8470D",
+  "duration_sec": 103.23,
+  "width": 1280,
+  "height": 720,
+  "fps_extract": 0.39,
+  "frames": 40,
+  "bili_title": "当你迷茫的时候，不如听听哈基米是怎么说的…",
+  "bili_uploader": "神秘艾姆妮西亚",
+  "bili_uploader_id": 325585671,
+  "comments_total": 533,
+  "comments_fetched": 3,
+  "danmaku_fetched": 155,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-06T23:34:57+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}
