@@ -14,11 +14,12 @@
 |---|---|---|---|---|---|---|---|
 | BV1D5SEBtENi | “一个共产主义幽灵，在资本主义上空盘旋！” | 影视安利菌丶 | 105.7s | 40 | 3/4901 | [digest](BV1D5SEBtENi/digest.md) | [链接](https://www.bilibili.com/video/BV1D5SEBtENi) |
 | BV1GJ411x7h7 | 【官方 MV】Never Gonna Give You Up - Rick Astley | 索尼音乐中国 | 212.31s | 40 | 3/243163 | [digest](BV1GJ411x7h7/digest.md) | [链接](https://www.bilibili.com/video/BV1GJ411x7h7) |
+| BV1Vh411r7wt | 【异灵术】戴佳伟自我否定3分钟 | 薯条先辈一动不动 | 180.51s | 40 | 3/5979 | [digest](BV1Vh411r7wt/digest.md) | [链接](https://www.bilibili.com/video/BV1Vh411r7wt) |
 | BV1i4o9BXEZg | 【叉寄】豆包大小姐想教我打牌（500一小时） | 叉寄 | 788.41s | 79 | 3/4934 | [digest](BV1i4o9BXEZg/digest.md) | [链接](https://www.bilibili.com/video/BV1i4o9BXEZg) |
 | BV1uJsG6LEuh | 当你迷茫的时候，不如听听哈基米是怎么说的… | 神秘艾姆妮西亚 | 103.23s | 40 | 3/533 | [digest](BV1uJsG6LEuh/digest.md) | [链接](https://www.bilibili.com/video/BV1uJsG6LEuh) |
 
 ## 最新入栈预览
 
-![BV1uJsG6LEuh](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uJsG6LEuh/frames/f001.jpg)
-![BV1uJsG6LEuh](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uJsG6LEuh/frames/f021.jpg)
-![BV1uJsG6LEuh](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uJsG6LEuh/frames/f040.jpg)
+![BV1Vh411r7wt](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1Vh411r7wt/frames/f001.jpg)
+![BV1Vh411r7wt](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1Vh411r7wt/frames/f021.jpg)
+![BV1Vh411r7wt](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1Vh411r7wt/frames/f040.jpg)

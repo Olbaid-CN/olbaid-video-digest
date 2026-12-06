@@ -1,0 +1,21 @@
+{
+  "slug": "BV1Vh411r7wt",
+  "bvid": "BV1Vh411r7wt",
+  "source_url": "https://www.bilibili.com/video/BV1Vh411r7wt",
+  "source_sha256": "1489EF1A764FF85196B72989C099A3E2057D4C2F7F96049996BA2CF200529E97",
+  "duration_sec": 180.51,
+  "width": 1280,
+  "height": 720,
+  "fps_extract": 0.22,
+  "frames": 40,
+  "bili_title": "【异灵术】戴佳伟自我否定3分钟",
+  "bili_uploader": "薯条先辈一动不动",
+  "bili_uploader_id": 8065620,
+  "comments_total": 5979,
+  "comments_fetched": 3,
+  "danmaku_fetched": 1200,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-06T23:38:27+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}
