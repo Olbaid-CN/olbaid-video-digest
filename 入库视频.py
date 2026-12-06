@@ -6,7 +6,7 @@
 """
 import base64, hashlib, json, os, re, subprocess, sys, time, urllib.request, zlib
 
-BASE = r'D:\Documents\qwen-agent\mnBD53Auzt\default'
+BASE = r'D:\infra'
 FF = os.path.join(BASE, 'ffmpeg', 'ffmpeg.exe')
 FFP = os.path.join(BASE, 'ffmpeg', 'ffprobe.exe')
 PY = sys.executable

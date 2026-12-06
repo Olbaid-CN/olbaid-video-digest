@@ -20,6 +20,6 @@
 
 ## 最新入栈预览
 
-![BV1Vh411r7wt](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1Vh411r7wt/frames/f001.jpg)
-![BV1Vh411r7wt](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1Vh411r7wt/frames/f021.jpg)
-![BV1Vh411r7wt](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1Vh411r7wt/frames/f040.jpg)
+![BV1D5SEBtENi](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1D5SEBtENi/frames/f001.jpg)
+![BV1D5SEBtENi](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1D5SEBtENi/frames/f021.jpg)
+![BV1D5SEBtENi](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1D5SEBtENi/frames/f040.jpg)
