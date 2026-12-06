@@ -1,0 +1,21 @@
+{
+  "slug": "BV1VYsm6pECC",
+  "bvid": "BV1VYsm6pECC",
+  "source_url": "https://www.bilibili.com/video/BV1VYsm6pECC",
+  "source_sha256": "E7286FAEEFD59885C48720D26C065322A92473CC7C7014B9528ABDA76C27E103",
+  "duration_sec": 21.15,
+  "width": 360,
+  "height": 640,
+  "fps_extract": 1.89,
+  "frames": 40,
+  "bili_title": "2023到2026编程语言变化趋势",
+  "bili_uploader": "择天AI",
+  "bili_uploader_id": 3461565542041959,
+  "comments_total": 1164,
+  "comments_fetched": 3,
+  "danmaku_fetched": 75,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-07T04:18:32+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}
