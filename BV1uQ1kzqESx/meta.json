@@ -1,0 +1,21 @@
+{
+  "slug": "BV1uQ1kzqESx",
+  "bvid": "BV1uQ1kzqESx",
+  "source_url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+  "source_sha256": "334057BBF6CB722A50D83B7591D3CDA366D3F51DB13F25EB02ED6095F9D441F9",
+  "duration_sec": 113.94,
+  "width": 1260,
+  "height": 720,
+  "fps_extract": 0.35,
+  "frames": 40,
+  "bili_title": "多 动 症 王 子",
+  "bili_uploader": "這麽熊",
+  "bili_uploader_id": 453611709,
+  "comments_total": 9430,
+  "comments_fetched": 3,
+  "danmaku_fetched": 600,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-07T04:22:31+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}

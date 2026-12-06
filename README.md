@@ -19,9 +19,10 @@
 | BV1emyfznE4E | 不办也得办 | 黑白の协奏曲 | 10.03s | 20 | 3/152 | [digest](BV1emyfznE4E/digest.md) | [链接](https://www.bilibili.com/video/BV1emyfznE4E) |
 | BV1i4o9BXEZg | 【叉寄】豆包大小姐想教我打牌（500一小时） | 叉寄 | 788.41s | 79 | 3/4934 | [digest](BV1i4o9BXEZg/digest.md) | [链接](https://www.bilibili.com/video/BV1i4o9BXEZg) |
 | BV1uJsG6LEuh | 当你迷茫的时候，不如听听哈基米是怎么说的… | 神秘艾姆妮西亚 | 103.23s | 40 | 3/533 | [digest](BV1uJsG6LEuh/digest.md) | [链接](https://www.bilibili.com/video/BV1uJsG6LEuh) |
+| BV1uQ1kzqESx | 多 动 症 王 子 | 這麽熊 | 113.94s | 40 | 3/9430 | [digest](BV1uQ1kzqESx/digest.md) | [链接](https://www.bilibili.com/video/BV1uQ1kzqESx) |
 
 ## 最新入栈预览
 
-![BV1VYsm6pECC](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1VYsm6pECC/frames/f001.jpg)
-![BV1VYsm6pECC](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1VYsm6pECC/frames/f021.jpg)
-![BV1VYsm6pECC](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1VYsm6pECC/frames/f040.jpg)
+![BV1uQ1kzqESx](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uQ1kzqESx/frames/f001.jpg)
+![BV1uQ1kzqESx](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uQ1kzqESx/frames/f021.jpg)
+![BV1uQ1kzqESx](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uQ1kzqESx/frames/f040.jpg)
