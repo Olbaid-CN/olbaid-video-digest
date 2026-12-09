@@ -1,0 +1,21 @@
+{
+  "slug": "BV1HZCgzxEwF",
+  "bvid": "BV1HZCgzxEwF",
+  "source_url": "https://www.bilibili.com/video/BV1HZCgzxEwF",
+  "source_sha256": "2F20128656D777F78D7B3CBC0804E115345492B3300DC603AEF8C8CFD4F0DBB8",
+  "duration_sec": 186.5,
+  "width": 1280,
+  "height": 720,
+  "fps_extract": 0.21,
+  "frames": 39,
+  "bili_title": "都少说几句豆包是区，我主人不爱听……",
+  "bili_uploader": "诶是新的冒险",
+  "bili_uploader_id": 3747584308940689,
+  "comments_total": 227,
+  "comments_fetched": 3,
+  "danmaku_fetched": 214,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-10T01:10:54+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}

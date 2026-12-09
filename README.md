@@ -15,6 +15,7 @@
 | BV1B6kZzJEog | 不给烟还想进小区《赛博朋克：外卖行者》 | 沙雕Mars | 74.0s | 40 | 3/783 | [digest](BV1B6kZzJEog/digest.md) | [链接](https://www.bilibili.com/video/BV1B6kZzJEog) |
 | BV1D5SEBtENi | “一个共产主义幽灵，在资本主义上空盘旋！” | 影视安利菌丶 | 105.7s | 40 | 3/4901 | [digest](BV1D5SEBtENi/digest.md) | [链接](https://www.bilibili.com/video/BV1D5SEBtENi) |
 | BV1GJ411x7h7 | 【官方 MV】Never Gonna Give You Up - Rick Astley | 索尼音乐中国 | 212.31s | 40 | 3/243163 | [digest](BV1GJ411x7h7/digest.md) | [链接](https://www.bilibili.com/video/BV1GJ411x7h7) |
+| BV1HZCgzxEwF | 都少说几句豆包是区，我主人不爱听…… | 诶是新的冒险 | 186.5s | 39 | 3/227 | [digest](BV1HZCgzxEwF/digest.md) | [链接](https://www.bilibili.com/video/BV1HZCgzxEwF) |
 | BV1VYsm6pECC | 2023到2026编程语言变化趋势 | 择天AI | 21.15s | 40 | 3/1164 | [digest](BV1VYsm6pECC/digest.md) | [链接](https://www.bilibili.com/video/BV1VYsm6pECC) |
 | BV1Vh411r7wt | 【异灵术】戴佳伟自我否定3分钟 | 薯条先辈一动不动 | 180.51s | 40 | 3/5979 | [digest](BV1Vh411r7wt/digest.md) | [链接](https://www.bilibili.com/video/BV1Vh411r7wt) |
 | BV1eAkWz2EQi | 【夜之城没有活着的单王】 | 月夜揽星河 | 22.04s | 40 | 3/1726 | [digest](BV1eAkWz2EQi/digest.md) | [链接](https://www.bilibili.com/video/BV1eAkWz2EQi) |
@@ -25,6 +26,6 @@
 
 ## 最新入栈预览
 
-![BV1eAkWz2EQi](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1eAkWz2EQi/frames/f001.jpg)
-![BV1eAkWz2EQi](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1eAkWz2EQi/frames/f021.jpg)
-![BV1eAkWz2EQi](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1eAkWz2EQi/frames/f040.jpg)
+![BV1HZCgzxEwF](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1HZCgzxEwF/frames/f001.jpg)
+![BV1HZCgzxEwF](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1HZCgzxEwF/frames/f020.jpg)
+![BV1HZCgzxEwF](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1HZCgzxEwF/frames/f039.jpg)
