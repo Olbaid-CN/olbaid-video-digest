@@ -1,0 +1,21 @@
+{
+  "slug": "BV1B6kZzJEog",
+  "bvid": "BV1B6kZzJEog",
+  "source_url": "https://www.bilibili.com/video/BV1B6kZzJEog",
+  "source_sha256": "34A2AF0AAC85B2D0F3EA0095E1CC9B575E23143F3749685793B8BC7A83D72F9B",
+  "duration_sec": 74.0,
+  "width": 1280,
+  "height": 720,
+  "fps_extract": 0.54,
+  "frames": 40,
+  "bili_title": "不给烟还想进小区《赛博朋克：外卖行者》",
+  "bili_uploader": "沙雕Mars",
+  "bili_uploader_id": 43739579,
+  "comments_total": 783,
+  "comments_fetched": 3,
+  "danmaku_fetched": 133,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-10T00:16:53+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}

@@ -12,6 +12,7 @@
 
 | 入栈 | 标题 | UP主/版权方 | 时长 | 帧 | 评论(抓/总) | 分镜 | 来源 |
 |---|---|---|---|---|---|---|---|
+| BV1B6kZzJEog | 不给烟还想进小区《赛博朋克：外卖行者》 | 沙雕Mars | 74.0s | 40 | 3/783 | [digest](BV1B6kZzJEog/digest.md) | [链接](https://www.bilibili.com/video/BV1B6kZzJEog) |
 | BV1D5SEBtENi | “一个共产主义幽灵，在资本主义上空盘旋！” | 影视安利菌丶 | 105.7s | 40 | 3/4901 | [digest](BV1D5SEBtENi/digest.md) | [链接](https://www.bilibili.com/video/BV1D5SEBtENi) |
 | BV1GJ411x7h7 | 【官方 MV】Never Gonna Give You Up - Rick Astley | 索尼音乐中国 | 212.31s | 40 | 3/243163 | [digest](BV1GJ411x7h7/digest.md) | [链接](https://www.bilibili.com/video/BV1GJ411x7h7) |
 | BV1VYsm6pECC | 2023到2026编程语言变化趋势 | 择天AI | 21.15s | 40 | 3/1164 | [digest](BV1VYsm6pECC/digest.md) | [链接](https://www.bilibili.com/video/BV1VYsm6pECC) |
@@ -23,6 +24,6 @@
 
 ## 最新入栈预览
 
-![BV1uQ1kzqESx](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uQ1kzqESx/frames/f001.jpg)
-![BV1uQ1kzqESx](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uQ1kzqESx/frames/f021.jpg)
-![BV1uQ1kzqESx](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1uQ1kzqESx/frames/f040.jpg)
+![BV1B6kZzJEog](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1B6kZzJEog/frames/f001.jpg)
+![BV1B6kZzJEog](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1B6kZzJEog/frames/f021.jpg)
+![BV1B6kZzJEog](https://cdn.jsdelivr.net/gh/Olbaid-CN/olbaid-video-digest@main/BV1B6kZzJEog/frames/f040.jpg)
