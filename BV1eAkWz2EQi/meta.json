@@ -1,0 +1,21 @@
+{
+  "slug": "BV1eAkWz2EQi",
+  "bvid": "BV1eAkWz2EQi",
+  "source_url": "https://www.bilibili.com/video/BV1eAkWz2EQi",
+  "source_sha256": "4FBB6206D17CEF9F9DCE9B4E094DD14D2B76545D54CBD2F9EFE46D140B724614",
+  "duration_sec": 22.04,
+  "width": 1280,
+  "height": 632,
+  "fps_extract": 1.82,
+  "frames": 40,
+  "bili_title": "【夜之城没有活着的单王】",
+  "bili_uploader": "月夜揽星河",
+  "bili_uploader_id": 35972032,
+  "comments_total": 1726,
+  "comments_fetched": 3,
+  "danmaku_fetched": 71,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-10T00:18:10+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}
