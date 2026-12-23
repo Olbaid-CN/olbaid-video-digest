@@ -1,0 +1,88 @@
+{
+  "bvid": "BV1fFmmzeEFs",
+  "fetched_at": "2026-12-23T14:32:06+08:00",
+  "view_code": 0,
+  "title": "GPT 大战 Gemini，机器鸭踢足球！",
+  "desc": "GPT 6.3 Astra 大战谷歌 Gemini 4 Neon，两个 AI 各操控一只机器鸭。只有一个球门，谁会先破门？\n\n🟡 方头鸭 GPT 6.3 Astra\n🔵 圆头鸭 Gemini 4 Neon\n\n第二回合，明明是 Gemini 离球更近，GPT 却从右边挤了进去。抢到球之后，它又往左挪了几步。看它最后用哪只脚射门，就知道这几步有多关键。\n\n片尾三球同屏回放，公布最终比分。你觉得哪一脚最聪明？",
+  "owner": {
+    "mid": 400534448,
+    "name": "陆吾智能LuwuDynamics",
+    "face": "https://i2.hdslb.com/bfs/face/99a582e2bb70997f571ccdc4d5cbed3d34304fab.jpg"
+  },
+  "stat": {
+    "aid": 117793823392607,
+    "view": 8927,
+    "danmaku": 3,
+    "reply": 32,
+    "favorite": 55,
+    "coin": 18,
+    "share": 39,
+    "now_rank": 0,
+    "his_rank": 0,
+    "like": 348,
+    "dislike": 0,
+    "evaluation": "",
+    "vt": 0
+  },
+  "pubdate": 1797391221,
+  "tname": "",
+  "pages": [
+    {
+      "cid": 44490424639,
+      "part": "GPT 大战 Gemini，机器鸭踢足球！",
+      "duration": 120
+    }
+  ],
+  "tags": [
+    "人工智能",
+    "机器人",
+    "机器鸭",
+    "具身智能",
+    "GPT",
+    "Gemini",
+    "机器人足球"
+  ],
+  "comments": {
+    "total": 32,
+    "fetched": 3,
+    "sort": "hot",
+    "items": [
+      {
+        "uname": "澄流",
+        "like": 52,
+        "ctime": 1797417700,
+        "message": "Gemini还没适应这具身体，GPT大人在第一回合就实现了适应身体，多角度观测球与球门的空间关系，利用空间关系找到并利用合适的射门角度，并控制躯体完成射门动作\n完成射门后，固化找球与球门空间关系并射门的流程供第二和第三回合重复调用，GPT大人恐怖如斯！！！[疼][疼][疼]"
+      },
+      {
+        "uname": "无敌适应大王",
+        "like": 5,
+        "ctime": 1797590710,
+        "message": "最近让skydive玩二游，确实肉眼可见的学习能力啊，一开始视角也不会调走路老撞墙，没一会就能自己流畅玩了[doge]"
+      },
+      {
+        "uname": "店主shopkeeper",
+        "like": 25,
+        "ctime": 1797398308,
+        "message": "试试用skydive呢"
+      }
+    ]
+  },
+  "danmaku": {
+    "fetched": 3,
+    "items": [
+      {
+        "p": "65.52000,1,25,16777215,1797498927,0,d4e27170,2268344424515964672,10",
+        "text": "gpt:你要干嘛?"
+      },
+      {
+        "p": "20.43100,1,25,16777215,1797870311,0,f0f5ed87,2271459823595929600,7",
+        "text": "哈哈哈哈哈哈"
+      },
+      {
+        "p": "58.40000,1,25,16777215,1797419067,0,793093fc,2267674514325022720,4",
+        "text": "牛氓"
+      }
+    ]
+  },
+  "subtitles": null
+}

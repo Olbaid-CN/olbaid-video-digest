@@ -1,0 +1,21 @@
+{
+  "slug": "BV1fFmmzeEFs",
+  "bvid": "BV1fFmmzeEFs",
+  "source_url": "https://www.bilibili.com/video/BV1fFmmzeEFs",
+  "source_sha256": "87E4586BC9D10C95B8D5612AD7BAD9FA8302DC60270ED4CD2E13BAE3F0751314",
+  "duration_sec": 120.0,
+  "width": 360,
+  "height": 640,
+  "fps_extract": 0.33,
+  "frames": 40,
+  "bili_title": "GPT 大战 Gemini，机器鸭踢足球！",
+  "bili_uploader": "陆吾智能LuwuDynamics",
+  "bili_uploader_id": 400534448,
+  "comments_total": 32,
+  "comments_fetched": 3,
+  "danmaku_fetched": 3,
+  "has_subtitles": false,
+  "model": "Qwen4-35B-A3B (UD-IQ4_XS, ROCm10+MTP, local llama.cpp b13002)",
+  "generated_at": "2026-12-23T14:34:51+08:00",
+  "note": "digest 为有损转述,时间戳为模型估计;关键帧稀疏采样;评论/弹幕为免登录接口实抓子集,非全量"
+}
